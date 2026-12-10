@@ -1,0 +1,164 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f5f1e8;
+    color: #26352d;
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #173d30, #315b43);
+    color: #f5f1e8;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+button {
+    background: #d6b66c;
+    color: #173d30;
+    border: none;
+    padding: 12px 25px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+nav {
+    background: #173d30;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #f5f1e8;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d6b66c;
+}
+
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+section h2 {
+    color: #24513b;
+    font-size: 30px;
+    border-bottom: 2px solid #c5a45e;
+    padding-bottom: 10px;
+}
+
+section h3 {
+    color: #315b43;
+}
+
+a {
+    color: #55784f;
+}
+
+a:hover {
+    color: #a17b32;
+}
+
+.chart {
+    background: white;
+    padding: 15px;
+    margin: 30px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.contestant-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.contestant-photo {
+    margin: 0;
+    text-align: center;
+}
+
+.contestant-photo img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.contestant-photo img:hover {
+    transform: scale(1.04);
+}
+
+figcaption {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer {
+    background: #173d30;
+    color: #f5f1e8;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+footer a {
+    color: #e4c77e;
+}
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .contestant-gallery {
+        grid-template-columns: 1fr;
+    }
+}
