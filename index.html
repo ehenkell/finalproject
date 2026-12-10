@@ -420,19 +420,26 @@
 
 </footer>
 
+
 <script>
+const revealElements = document.querySelectorAll("section, .contestant-photo");
+
 const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
         if (entry.isIntersecting) {
             entry.target.classList.add("visible");
         }
     });
+}, {
+    threshold: 0.1
 });
 
-document.querySelectorAll(".reveal").forEach((element) => {
+revealElements.forEach((element) => {
+    element.classList.add("reveal");
     observer.observe(element);
 });
 </script>
+
 
 </body>
 </html>
