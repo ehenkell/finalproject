@@ -1,113 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Outwit. Outplay. Outlast.</title>
-
+    <title>Outwit. Outplay. Outlast. | Survivor Data Project</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header class="hero">
+<header class="hero">
+    <p class="small-title">A SURVIVOR DATA PROJECT</p>
+    <h1>OUTWIT. OUTPLAY. OUTLAST.</h1>
+    <h2>What Does It Actually Take to Win Survivor?</h2>
+    <p class="author">By Emily Henkell</p>
+    <a href="#introduction" class="start-button">Explore the Data</a>
+</header>
 
-        <p class="small-title">A SURVIVOR DATA PROJECT</p>
+<section id="introduction">
 
-        <h1>OUTWIT. OUTPLAY. OUTLAST.</h1>
+    <h2>What Makes a Sole Survivor?</h2>
 
-        <h2>What Does It Actually Take to Win Survivor?</h2>
-
-        <p class="author">By Emily Henkell</p>
-
-    </header>
-
-     <section id="introduction">
-
-        <h2>What Makes a Survivor Winner?</h2>
-
-        <p>
-            Since its premiere in 2000, Survivor has become one of the
-        longest-running reality competition shows, bringing together
+    <p>
+        Since its premiere in 2000, <em>Survivor</em> has become one of
+        the longest-running reality competition shows, bringing together
         contestants from different backgrounds to compete in a game of
         physical challenges, social relationships, and strategic
-        decision-making. Although every season introduces a new group
-        of contestants, certain questions remain consistent: What makes
-        someone successful in the game, and are some contestants more
-        likely to win than others?
-        </p>
+        decision-making. According to <a href="https://www.history.com/this-day-in-history/august-23/first-survivor-finale-airs" target="_blank">History's account of the show's first season</a>,
+        the series premiered on May 31, 2000, and introduced audiences
+        to a competition in which contestants had to survive together
+        while voting one another out.
+    </p>
 
-        <p>
-              While alliances, personality, and strategy are difficult to
+    <p>
+        Although every season introduces a new group of contestants,
+        certain questions remain consistent: What makes someone
+        successful in the game, and are some contestants more likely
+        to win than others? In a <a href="https://www.cbsnews.com/news/survivor-host-jeff-probst-on-15-years-season-30-groundbreaking-format/" target="_blank">CBS News interview</a>,
+        host Jeff Probst described the show's format as a competition
+        built around strangers having to work together while also
+        competing against one another. That balance between cooperation
+        and competition is what makes the game so difficult to predict.
+    </p>
+
+    <p>
+        While alliances, personality, and strategy are difficult to
         measure, contestant demographics may reveal patterns that help
         explain differences in performance. Age, gender, and occupation
         are all characteristics that can influence how contestants
         approach the game and how other players perceive them.
-        </p>
-
-          </p>
+        A <a href="https://www.cbsnews.com/news/behind-the-scenes-of-survivor-season-48/" target="_blank">behind-the-scenes report from CBS News</a>
+        also highlights how contestants must manage their public
+        identities and build trust while competing.
+    </p>
 
     <p>
         Occupation is particularly interesting because contestants
-        sometimes choose not to reveal their real professions. A job
-        associated with strategy or competition, such as being a lawyer,
-        could make someone appear threatening to other players. This
-        raises the question of whether a contestant's background can
-        affect their chances of making it far in the game.
+        sometimes choose not to reveal their real professions. Lawyers,
+        for example, may worry that other players will view them as
+        especially persuasive or strategic. In a
+        <a href="https://www.amny.com/law/kyle-fraser-survivor-brooklyn-bar-strategy/" target="_blank">2026 interview with Survivor winner Kyle Fraser</a>,
+        Fraser explained why he hid his career as an attorney during
+        the game. A <a href="https://parade.com/tv/genevieve-mushaluk-survivor-47" target="_blank">Parade interview with Season 47 contestant Genevieve Mushaluk</a>
+        also illustrates how contestants think about revealing or
+        concealing their professional backgrounds.
     </p>
 
     <p>
         This project examines contestant data from the first 43 seasons
-        of Survivor to explore whether age and gender are associated
-        with success. Rather than focusing only on the winner, I also
-        look at contestants who reach the final three. Reaching the
-        final three does not guarantee a win, but it provides another
-        way to measure how far contestants advance.
+        of <em>Survivor</em> to explore whether age and gender are
+        associated with success. Rather than focusing only on the
+        winner, I also look at contestants who reach the final three.
+        Reaching the final three does not guarantee a win, but it
+        provides another way to measure how far contestants advance.
+        The data comes from the
+        <a href="https://www.kaggle.com/datasets/justinveiner/survivor-cbs-dataset" target="_blank">Survivor CBS contestant dataset on Kaggle</a>.
     </p>
 
     <p>
-        The goal is to find out whether Survivor has a typical
+        The goal is to find out whether <em>Survivor</em> has a typical
         successful contestant, or whether the data suggests that
         people with very different backgrounds can make it to the end.
     </p>
 
+</section>
 
-        <img src="https://people.com/thmb/xZFS3OEXpwlv_QW90ZpdpJbXGbE=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(329x0:331x2)/group-shot-660-b1c15bd7fcd94a70a222dfaeb6cd2a09.jpg"
-             alt="Survivor 20 contestants">
-
-    </section>
-
-    <section id="winners">
+<section id="winners">
 
     <h2>No Typical Survivor Winner</h2>
 
     <p>
-        One of the biggest questions surrounding Survivor is whether
-        there is a certain type of person who is more likely to win.
-        Looking at the ages of the winners across the first 43 seasons,
-        however, suggests that there is no single age that guarantees
-        success.
+        One of the biggest questions surrounding <em>Survivor</em> is
+        whether there is a certain type of person who is more likely
+        to win. Looking at the ages of the winners across the first
+        43 seasons, however, suggests that there is no single age
+        that guarantees success.
     </p>
+
+    <div class="chart">
+        <iframe
+            title="There Is No Typical Survivor Winner"
+            aria-label="Line chart"
+            id="datawrapper-chart-16oz1"
+            src="https://datawrapper.dwcdn.net/16oz1/1/"
+            scrolling="no"
+            frameborder="0"
+            style="width: 0; min-width: 100% !important; border: none;"
+            height="422"
+            data-external="1">
+        </iframe>
+    </div>
 
     <p>
         The average age of a winner in this dataset was approximately
         31.6. However, the ages varied considerably. The youngest winner
         was 21, while the oldest was 57. This range challenges the idea
-        that Survivor is a game that only favors younger contestants.
+        that <em>Survivor</em> is a game that only favors younger
+        contestants. The show's history includes winners from very
+        different stages of life, as also reflected in
+        <a href="https://www.history.com/this-day-in-history/august-23/first-survivor-finale-airs" target="_blank">coverage of its earliest winner, Richard Hatch</a>.
     </p>
- <div class="chart">
-        <iframe
-            title="No Typical Survivor Winner"
-            src= "https://datawrapper.dwcdn.net/16oz1/1/"
-            scrolling="no"
-            frameborder="0"
-            style="width: 0; min-width: 100% !important; border: none;"
-            height="400"
-            data-external="1">
-        </iframe>
-    </div>
- <p>
+
+    <p>
         Although physical challenges are an important part of the
         competition, winning also requires social awareness, strategic
         thinking, and the ability to adapt to changing relationships.
@@ -117,23 +131,25 @@
     </p>
 
     <p>
-        Instead, Survivor has produced winners from very different
-        age groups. The data suggests that there is no one-size-fits-all
-        profile for a Sole Survivor. A contestant does not have to be
-        particularly young or particularly old to win.
+        Instead, <em>Survivor</em> has produced winners from very
+        different age groups. The data suggests that there is no
+        one-size-fits-all profile for a Sole Survivor. A contestant
+        does not have to be particularly young or particularly old
+        to win.
     </p>
 
 </section>
-    <section id="final-three">
+
+<section id="final-three">
 
     <h2>Who Makes It to the Final Three?</h2>
 
     <p>
-        Winning Survivor is the ultimate goal, but reaching the final
-        three is already a major accomplishment. To explore which
-        contestants are more likely to make it that far, I compared
-        the number of contestants in each gender category with the
-        number who reached the final three.
+        Winning <em>Survivor</em> is the ultimate goal, but reaching
+        the final three is already a major accomplishment. To explore
+        which contestants are more likely to make it that far, I
+        compared the number of contestants in each gender category
+        with the number who reached the final three.
     </p>
 
     <div class="chart">
@@ -150,7 +166,7 @@
         </iframe>
     </div>
 
-<p>
+    <p>
         In the dataset, 61 of 391 female contestants reached the final
         three, or approximately 15.6%. Among male contestants, 68 of
         393 reached the final three, or approximately 17.3%.
@@ -167,12 +183,23 @@
     </p>
 
     <p>
-        Looking at the percentage of contestants who reach the final
-        three gives a better sense of how frequently each group
-        advances than simply counting winners. Still, gender is only
-        one characteristic, and the data cannot account for the
-        alliances, relationships, and individual decisions that shape
-        each season.
+        Gender and representation have also been examined by
+        researchers outside of this project. A 2023 study published
+        in <em>Psychological Science</em>, titled
+        <a href="https://journals.sagepub.com/doi/10.1177/09567976231165665" target="_blank">"Surviving Racism and Sexism: What Votes in the Television Program Survivor Reveal About Discrimination"</a>,
+        analyzed 731 contestants across 40 seasons. The researchers
+        found evidence of racial and gender bias at multiple stages
+        of the competition. Their research looks at voting patterns
+        and outcomes, adding another perspective to the question
+        of whether contestants experience the game differently.
+    </p>
+
+    <p>
+        My chart focuses specifically on reaching the final three,
+        while the study examines several stages of the game. These
+        are not exactly the same measurements, but both demonstrate
+        why looking beyond the winner can reveal more about the
+        competition.
     </p>
 
 </section>
@@ -183,12 +210,12 @@
 
     <p>
         Age is another characteristic that may influence a contestant's
-        experience on Survivor. Younger contestants may have an
-        advantage in physical challenges, while older contestants may
-        bring more life experience, patience, or social skills to the
-        game. To investigate this, I grouped contestants into five
-        age ranges and compared how many from each group reached the
-        final three.
+        experience on <em>Survivor</em>. Younger contestants may have
+        an advantage in physical challenges, while older contestants
+        may bring more life experience, patience, or social skills
+        to the game. To investigate this, I grouped contestants into
+        five age ranges and compared how many from each group reached
+        the final three.
     </p>
 
     <div class="chart">
@@ -219,8 +246,8 @@
         contestants consistently outperforming older ones. In fact,
         the 45–54 age group had the highest percentage of contestants
         reaching the final three. This challenges the assumption that
-        physical ability and youth are the most important factors in
-        advancing through the competition.
+        physical ability and youth are the most important factors
+        in advancing through the competition.
     </p>
 
     <p>
@@ -232,10 +259,151 @@
     </p>
 
     <p>
+        The show's casting and format have also changed over time.
+        In a <a href="https://www.cbsnews.com/news/survivor-jeff-probst-tv-longest-running-reality-competition/" target="_blank">2025 CBS News interview</a>,
+        Jeff Probst discussed the show's evolution and the different
+        backgrounds contestants bring to the competition. This is
+        useful context because the contestants in the dataset span
+        more than two decades of television.
+    </p>
+
+    <p>
         Overall, the data suggests that age may play a role in a
         contestant's experience, but it does not create a clear
         advantage for younger players. Reaching the final three
         appears possible across different age groups.
     </p>
 
+</section>
 
+<section id="conclusion">
+
+    <h2>So, Is There a Formula for Winning?</h2>
+
+    <p>
+        Taken together, these charts suggest that there is no simple
+        formula for succeeding on <em>Survivor</em>. Winners have
+        ranged from their early twenties to their late fifties,
+        and contestants across different age groups and genders
+        have reached the final three.
+    </p>
+
+    <p>
+        The age comparison is especially interesting because
+        contestants between 45 and 54 had the highest rate of
+        reaching the final three in this dataset. This challenges
+        the idea that younger contestants automatically have an
+        advantage. The gender comparison also showed relatively
+        similar rates of reaching the final three.
+    </p>
+
+    <p>
+        However, these patterns do not prove that age or gender
+        causes a contestant to perform better. <em>Survivor</em>
+        is a social and strategic competition, and factors such
+        as alliances, trust, personality, challenge performance,
+        and timing are difficult to capture through demographic
+        data alone. As Jeff Probst has discussed in
+        <a href="https://www.cbs.com/shows/video/9Gy306_mj6kD_T1arwDXPojuPLNlx1Dp/" target="_blank">his extended CBS interview</a>,
+        the show's social dynamics and human behavior are central
+        to what makes the competition work.
+    </p>
+
+    <p>
+        There may not be a typical Survivor winner, but that is
+        part of what makes the show interesting. Every season
+        introduces a different group of people, and contestants
+        with very different backgrounds have found ways to make
+        it to the end. Ultimately, the data suggests that success
+        in <em>Survivor</em> is not limited to one type of person.
+    </p>
+
+    <p class="final-line">
+        Outwit. Outplay. Outlast. There is more than one way to do it.
+    </p>
+
+</section>
+
+<footer id="sources">
+
+    <h2>Sources & Works Cited</h2>
+
+    <ol>
+        <li>
+            HISTORY.com Editors.
+            <a href="https://www.history.com/this-day-in-history/august-23/first-survivor-finale-airs" target="_blank">
+                "First 'Survivor' Finale Airs."
+            </a>
+            History, updated May 27, 2025.
+        </li>
+
+        <li>
+            CBS News.
+            <a href="https://www.cbsnews.com/news/survivor-host-jeff-probst-on-15-years-season-30-groundbreaking-format/" target="_blank">
+                "'Survivor' Host Jeff Probst on 15 Years of Groundbreaking TV."
+            </a>
+            February 24, 2015.
+        </li>
+
+        <li>
+            Vigliotti, Jonathan.
+            <a href="https://www.cbsnews.com/news/behind-the-scenes-of-survivor-season-48/" target="_blank">
+                "Behind the Scenes of 'Survivor' Season 48."
+            </a>
+            CBS News, February 23, 2025.
+        </li>
+
+        <li>
+            Kunz, Erin M. O'Mara, Jennifer L. Howell, and Nicole Beasley.
+            <a href="https://journals.sagepub.com/doi/10.1177/09567976231165665" target="_blank">
+                "Surviving Racism and Sexism: What Votes in the Television Program Survivor Reveal About Discrimination."
+            </a>
+            <em>Psychological Science</em>, vol. 34, no. 6, 2023.
+        </li>
+
+        <li>
+            Parrott, Max.
+            <a href="https://www.amny.com/law/kyle-fraser-survivor-brooklyn-bar-strategy/" target="_blank">
+                "Kyle Fraser, Attorney and 'Survivor' Winner, Talks to Brooklyn Bar About Strategy and Adversity in Law and on the Island."
+            </a>
+            amNewYork, September 25, 2026.
+        </li>
+
+        <li>
+            Parade.
+            <a href="https://parade.com/tv/genevieve-mushaluk-survivor-47" target="_blank">
+                "Genevieve Mushaluk — Survivor 47 Cast Member Interview."
+            </a>
+            Parade.
+        </li>
+
+        <li>
+            Veiner, Justin.
+            <a href="https://www.kaggle.com/datasets/justinveiner/survivor-cbs-dataset" target="_blank">
+                "Survivor CBS Dataset."
+            </a>
+            Kaggle.
+        </li>
+
+        <li>
+            CBS News.
+            <a href="https://www.cbsnews.com/news/survivor-jeff-probst-tv-longest-running-reality-competition/" target="_blank">
+                "'Survivor' Host Jeff Probst on the Evolution of TV's Longest-Running Reality Competition."
+            </a>
+            February 25, 2025.
+        </li>
+    </ol>
+
+    <p>
+        This project examines contestant appearances from Seasons
+        1–43. Contestants who appeared in multiple seasons may be
+        represented more than once because each season appearance
+        is treated as a separate competition entry.
+    </p>
+
+    <p>Created by Emily Henkell | 2026</p>
+
+</footer>
+
+</body>
+</html>
